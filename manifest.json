@@ -1,0 +1,24 @@
+{
+  "id": "./",
+  "name": "Crypto Ledger",
+  "short_name": "Crypto Ledger",
+  "description": "Your private crypto airdrop and trading journal.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f4f6fb",
+  "theme_color": "#171b35",
+  "categories": [
+    "finance",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
